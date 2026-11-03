@@ -1,6 +1,6 @@
 # WHMCS Simplified Chinese Language Pack
 
-[简体中文](https://github.com/Rodots/WHMCS-zh-CN/blob/main/README.md) · [繁體中文](https://github.com/Rodots/WHMCS-zh-CN/blob/main/README_zh_TW.md) · English
+[简体中文](./README.md) · [繁體中文](./README_zh_TW.md) · English
 
 #### Compatible with WHMCS 9.x · WHMCS-zh-CN · @Rodots
 
